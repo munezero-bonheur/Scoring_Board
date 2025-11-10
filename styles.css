@@ -1,0 +1,73 @@
+body {
+    margin-top: 30px;
+    margin-left: 0;
+    margin-right: 0;
+    background-image: url("https://images.unsplash.com/photo-1574907060871-4555aa8aca75?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mjh8fGJhc2tldGJhbGwlMjBjb3VydHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500");
+    background-size: cover;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    max-height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+@font-face {
+    font-family: Cursed Timer ULIL;
+    src: url("CursedTimerUlil-Aznm.ttf");
+}
+.container {
+    display: flex;
+    
+    justify-content: space-around;
+    width: 575px;
+    height: 385px;
+    background: #1B244A;
+    color: #EEEEEE;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    font-size: 40px;
+}
+#display-home {
+    width: 155px;
+    height: 120px;
+    background: #080001;
+    border-radius: 5px;
+    font-family: Cursed Timer ULiL;
+    font-size:70px;
+    color: rgb(240, 41, 41);
+    padding: 25px 5px 0px 5px;
+    
+
+}
+#display-guest {
+    width: 155px;
+    height: 120px;
+    background: #080001;
+    border-radius: 5px;
+    font-family: Cursed Timer ULiL;
+    font-size:70px;
+    color: rgb(240, 41, 41);
+    padding: 25px 5px 0px 5px;
+}
+.btn {
+    width: 200px;
+    height: 50px;
+    color: #9AABD8;
+    padding: 10px 5px;
+    margin: 2px 0;
+    text-align: start;
+    justify-content: space-around;
+    
+}
+button {
+    height: 35px;
+    width: 43px;
+    background: none;
+    color: #9AABD8 ;
+    border: 2px solid #9AABD8;
+    border-radius: 3px;
+    font-family: Cursed Timer ULIL;
+    font-size: 25px;
+    padding: 15x 12px;
+   
+}
